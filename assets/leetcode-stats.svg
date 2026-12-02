@@ -58,19 +58,19 @@
   <rect width="714" height="326" rx="16" class="card-bg" />
 
     <!-- Circular Gauge Background Tracks -->
-    <path d="M 179.04 263.96 A 135 135 0 0 1 146.88 124.47" stroke="#3c504a" stroke-width="11" stroke-linecap="round" />
-    <path d="M 146.88 124.47 A 135 135 0 0 1 401.29 122.15" stroke="#51452d" stroke-width="11" stroke-linecap="round" />
-    <path d="M 401.29 122.15 A 135 135 0 0 1 369.96 263.96" stroke="#4d2f2d" stroke-width="11" stroke-linecap="round" />
+    <path d="M 179.04 263.96 A 135 135 0 0 1 146.82 124.65" stroke="#3c504a" stroke-width="11" stroke-linecap="round" />
+    <path d="M 146.82 124.65 A 135 135 0 0 1 401.25 122.04" stroke="#51452d" stroke-width="11" stroke-linecap="round" />
+    <path d="M 401.25 122.04 A 135 135 0 0 1 369.96 263.96" stroke="#4d2f2d" stroke-width="11" stroke-linecap="round" />
 
     <!-- Circular Gauge Active Solved Highlights -->
-    <path d="M 179.04 263.96 A 135 135 0 0 1 159.75 239.61" stroke="#58b8b9" stroke-width="11" stroke-linecap="round" />
-    <path d="M 146.88 124.47 A 135 135 0 0 1 153.54 108.56" stroke="#f4ba40" stroke-width="11" stroke-linecap="round" />
-    <circle cx="401.29" cy="122.15" r="5.5" fill="#e24a41" />
+    <path d="M 179.04 263.96 A 135 135 0 0 1 159.83 239.75" stroke="#58b8b9" stroke-width="11" stroke-linecap="round" />
+    <path d="M 146.82 124.65 A 135 135 0 0 1 153.52 108.60" stroke="#f4ba40" stroke-width="11" stroke-linecap="round" />
+    <circle cx="401.25" cy="122.04" r="5.5" fill="#e24a41" />
 
     <!-- Center Gauge Numbers -->
     <g transform="translate(0, 0)">
       <text x="256" y="145" class="center-total">320</text>
-      <text x="256" y="151" class="center-max">/4128</text>
+      <text x="256" y="151" class="center-max">/4129</text>
       
       <!-- Checkmark + Solved centered as a group -->
       <g transform="translate(226, 192)">
@@ -87,20 +87,20 @@
     <g transform="translate(531, 33)">
       <rect width="161" height="78" rx="10" class="pill-bg" />
       <text x="80.5" y="27" class="text-title" fill="#58b8b9">Easy</text>
-      <text x="80.5" y="56" class="text-ratio">202/979</text>
+      <text x="80.5" y="56" class="text-ratio">201/978</text>
     </g>
 
     <!-- Medium Pill -->
     <g transform="translate(531, 127)">
       <rect width="161" height="78" rx="10" class="pill-bg" />
       <text x="80.5" y="27" class="text-title" fill="#f4ba40">Med.</text>
-      <text x="80.5" y="56" class="text-ratio">112/2154</text>
+      <text x="80.5" y="56" class="text-ratio">113/2155</text>
     </g>
 
     <!-- Hard Pill -->
     <g transform="translate(531, 221)">
       <rect width="161" height="78" rx="10" class="pill-bg" />
       <text x="80.5" y="27" class="text-title" fill="#e24a41">Hard</text>
-      <text x="80.5" y="56" class="text-ratio">6/995</text>
+      <text x="80.5" y="56" class="text-ratio">6/996</text>
     </g>
 </svg>
